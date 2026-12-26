@@ -137,6 +137,7 @@
 ```yaml
 profile:
   learning: 
+    -RUST
     - "Advanced High-Frequency Trading Algorithms"
     - "Large Language Model Fine-tuning"
   building:
